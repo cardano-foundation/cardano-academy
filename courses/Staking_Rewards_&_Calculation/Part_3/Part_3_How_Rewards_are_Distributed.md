@@ -41,3 +41,23 @@ Prior to the Conway era, only the genesis entities would be entitled to move fun
 In the Conway era, the management of the treasury, amongst other governance topics, has been shifted to on-chain governance where a combination of the DReps, the Constitutional Committee and SPOs decide depending on the proposal. The Cardano Improvement Proposal (CIP) 1694 outlines this new design, which is a significant step towards full on-chain governance. The updated Constitution was ratified on-chain in early 2025.
 
 ![Treasury: each epoch adds ada used to finance network activities or projects; the Voltaire phase is a vital pillar for on-chain governance](Assets/part_3.4.png)
+
+## Questions
+
+1\. What is the parameter representing the ideal number of stake pools?\
+A) Pledge\
+B) d\
+C) Pi\
+**D) k**
+
+2\. What is the name of the innovation fund in the Cardano ecosystem that utilizes funds from the treasury?\
+**A) Project Catalyst**\
+B) Voltaire Fund\
+C) Ouroboros Initiative\
+D) Community Development Program
+
+3\. What is the percentage of the total rewards that is allocated to the Cardano treasury, represented by the parameter 'τ' (tau)?\
+A) 10%\
+**B) 20%**\
+C) 30%\
+D) 40%
