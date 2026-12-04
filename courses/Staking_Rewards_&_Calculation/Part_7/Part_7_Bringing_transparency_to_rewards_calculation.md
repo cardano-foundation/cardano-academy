@@ -9,3 +9,23 @@ The Foundation started with the formula implementation and edge case documentati
 ![Rewards flow chart: transaction fees and monetary expansion form the total rewards pot, distributed to stake pools, SPOs, delegators, reserves and the treasury](Assets/part_7.1.png)
 
 This initiative also ultimately concerns the treasury value, which is intended to fund the decentralized development of the ecosystem, pool rewards, and transaction fees. Consequently, it directly impacts aspects that every Cardano user should care about, including the rewards deployment in the ecosystem they are a part of. At the same time, all contributors, whether sharing code or information, play an important role in bringing more trust and transparency to the ecosystem, and thereby improving conditions for increased blockchain adoption.
+
+## Questions
+
+1\. What does the MIR certificate mechanism in Cardano refer to?\
+A) Monetary Incentive for Rewards\
+B) Mandatory Interest Rate\
+**C) Move Instantaneous Rewards**\
+D) Multi-Input Reconciliation
+
+2\. What is the significance of the treasury value in the Cardano ecosystem?\
+A) It is used to limit transaction fees\
+**B) It funds decentralized development, pool rewards, and transaction fees**\
+C) It prevents community collaboration\
+D) It restricts rewards deployment
+
+3\. Why might using the formula for the next epoch to calculate the treasury value yield inaccurate results?\
+A) The formula is not recorded on the blockchain\
+B) The formula is only applicable after epoch 271\
+**C) Edge cases like Project Catalyst proposals or MIR certificates are not always accounted for**\
+D) The treasury value is fixed and never changes
