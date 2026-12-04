@@ -27,3 +27,47 @@ Another particularly interesting parameter is called the pledge. The pledge repr
 Attracting delegation is not an exact science. Besides marketing and branding, some parameters provide a means for stake pools to compete with one another. A higher pledge or a lower variable fee is usually good to attract delegators. With incentives for stake pools, delegators, and liquid staking, Cardano ensures that a high amount of the total available stake takes part in the consensus at all times, helping secure the network against malicious actors.
 
 ![Stake pool: delegated stake from three users plus the SPO's pledge make up the pool's stake](Assets/part_2.4.png)
+
+## Questions
+
+1\. What is the term for the number of tokens a Stake Pool Operator personally contributes to block production?\
+A) Delegated stake\
+B) **Pledge**\
+C) Active stake\
+D) Reserve
+
+2\. What is a key characteristic of Cardano's delegation system that distinguishes it from other proof-of-stake systems?\
+A) Tokens are locked for a fixed period\
+**B) Stake remains liquid throughout the delegation process**\
+C) Only a limited number of users can delegate to a single pool\
+D) Delegation requires a minimum amount of ADA
+
+3\. What is the term for the configurable protocol parameter that determines the percentage of the reserve put into circulation each epoch?\
+A) Token issuance rate\
+B) Reserve ratio\
+C) Inflation rate\
+**D) Monetary expansion (ρ)**
+
+4\. What is the current value of the monetary expansion parameter (ρ) in Cardano?\
+A) 0.1%\
+B) 0.5%\
+**C) 0.3%**\
+D) 3%
+
+5\. In the Cardano protocol, what is the minimum flat cost that is deducted from the total rewards granted to a stake pool?\
+A) 100 ada\
+**B) 170 ada**\
+C) 340 ada\
+D) 250 ada
+
+6\. What is the purpose of the pledge parameter in Cardano's stake pool system?\
+A) To ensure that all delegators receive equal rewards\
+B) To prevent stake pools from becoming too small\
+**C) To incentivize stake pool operators to have "skin in the game"**\
+D) To limit the number of stake pools in the network
+
+17\. What is the name of the special reserve of tokens in the Cardano network used to fund its ecosystem's development?\
+**A) Cardano treasury**\
+B) Reserve pool\
+C) Development fund\
+D) Community chest
