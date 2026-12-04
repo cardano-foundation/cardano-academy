@@ -15,3 +15,23 @@ Open sourcing the rewards calculation, on the other hand, can empower public ins
 ![Open sourcing enables inspection, review, verification and education](Assets/part_6.1.png)
 
 Open sourcing the rewards calculation also acts as a useful way to educate people about Cardano’s decentralized treasury system and provides insights into the use of transaction fees. The open source repository serves as both a testbed for validating the ledger rules and ada pot values and a Java library used by [yaci-store](https://github.com/bloxbean/yaci-store), a scoped chain indexer, to deliver rewards data without the need for [DB Sync](https://github.com/input-output-hk/cardano-db-sync), which is a Haskell tool for crawling node data and then accessing it through a PostgreSQL database.
+
+## Questions
+
+1\. What is the total supply of ADA tokens in the Cardano network?\
+A) 25 billion\
+B) 35 billion\
+**C) 45 billion**\
+D) 55 billion
+
+2\. Why is it challenging to calculate the total rewards pot for epochs prior to epoch 350?\
+A) The formulas were not implemented until after epoch 350\
+B) No data is available for epochs before 350\
+C) The treasury was not established until epoch 350\
+**D) The formula adjusted over time, and rules changed during hard forks**
+
+3\. What is the role of yaci-store in the context of the open-source rewards calculation? (part 6)\
+**A) It is a Java library delivering rewards data without needing DB Sync**\
+B) It serves as a Haskell tool for crawling node data\
+C) It replaces the Cardano ledger specifications\
+D) It restricts access to PostgreSQL databases
