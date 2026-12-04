@@ -8,7 +8,7 @@ The remaining rewards are divided between all block producers and delegators pro
 
 Then, as we just saw, block producers, or simply stake pools, are assigned rewards for themselves according to their performance and chosen parameter choices. And finally, the system divides the remaining rewards proportionally among all the other delegators. So, how much reward does a block producer receive in total? Here's a brief explanation.
 
-![Rewards flow chart: transaction fees and monetary expansion form the total rewards pot, distributed to stake pools, SPOs, delegators, reserves and the treasury](Assets/part_3.1.png)
+![Rewards flow chart: transaction fees and monetary expansion form the total rewards pot, distributed to stake pools, SPOs, delegators, reserves and the treasury](Assets/unit_3.1.png)
 
 The image shows that the block producer receives a portion of the total reward pot R based on a complex formula. For now, just know that the total reward R comprises two main components. First, the block includes all transaction fees of the transactions that are part of it. This component is similar to proof-of-work consensus. Second, the system calculates the monetary expansion periodically as additional rewards to be distributed to block producers for their work.
 
@@ -20,13 +20,13 @@ Nevertheless, this mechanism alone isn’t sufficient. A single actor can run mu
 
 True to the design principles of Cardano, a0 and k are also updatable protocol parameters, so they can be adjusted to tune the system better.
 
-![Cardano's monetary expansion: the reward formula with total reward R, pledge influence factor a0 = 0.3 and stake pool saturation k = 500](Assets/part_3.2.png)
+![Cardano's monetary expansion: the reward formula with total reward R, pledge influence factor a0 = 0.3 and stake pool saturation k = 500](Assets/unit_3.2.png)
 
 ## Rewards Delay
 
 As a consequence of the stake only becoming active in the following epoch it is assigned, rewards are also delayed. All the more so since rewards also depend on the pool’s performances on the epoch. And to avoid overloading the node on each epoch boundary, the system actually spreads the rewards calculation across the entire following epoch. The whole reward schedule can be a little hard to grasp, but the gist is that stake only becomes active after a delay and, thus, starts generating rewards after that delay. Then it is a cycle which repeats itself, which means that the system accrues rewards every epoch.
 
-![Rewards delay: delegate in epoch N, stake registered in N+1, active and earning in N+2, rewards calculated in N+3 and paid out in N+4](Assets/part_3.3.png)
+![Rewards delay: delegate in epoch N, stake registered in N+1, active and earning in N+2, rewards calculated in N+3 and paid out in N+4](Assets/unit_3.3.png)
 
 To get a better understanding of how the rewards process works, visit the [Cardano.org](https://new-cardano-org-staging.netlify.app/calculator_demo/) website which hosts a staking calculator for estimating your potential rewards based on the various parameters.
 
@@ -40,7 +40,7 @@ Prior to the Conway era, only the genesis entities would be entitled to move fun
 
 In the Conway era, the management of the treasury, amongst other governance topics, has been shifted to on-chain governance where a combination of the DReps, the Constitutional Committee and SPOs decide depending on the proposal. The Cardano Improvement Proposal (CIP) 1694 outlines this new design, which is a significant step towards full on-chain governance. The updated Constitution was ratified on-chain in early 2025.
 
-![Treasury: each epoch adds ada used to finance network activities or projects; the Voltaire phase is a vital pillar for on-chain governance](Assets/part_3.4.png)
+![Treasury: each epoch adds ada used to finance network activities or projects; the Voltaire phase is a vital pillar for on-chain governance](Assets/unit_3.4.png)
 
 ## Questions
 
