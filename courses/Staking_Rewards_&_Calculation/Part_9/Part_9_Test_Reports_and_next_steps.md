@@ -7,3 +7,17 @@ To ensure the stability and reliability of this project, unit tests have been im
 The repo also contains (as requested by the community) a section which is called "treasury development" and it lists for each epoch the actual amount of the ADA put into the treasury compared to the 20% that it should be (in relative and absolute numbers). Also included is the total amount that was paid on top of the treasury cut (because of the ledger rules) to the treasury over all epochs until now (4.2 million ADA).
 
 If you are interested in knowing more about this project, please visit the [project on GitHub](https://github.com/cardano-foundation/cf-java-rewards-calculation) where you’ll find additional information such as some [Interesting Facts](https://github.com/cardano-foundation/cf-java-rewards-calculation#-interesting-facts) that arose during the research, a [Getting started guide](https://github.com/cardano-foundation/cf-java-rewards-calculation#-getting-started) as well as the project’s [roadmap](https://github.com/cardano-foundation/cf-java-rewards-calculation#-roadmap). Please note all Cardano Academy courses are supported by an ever expanding [glossary](https://github.com/cardano-foundation/cardano-academy/blob/main/glossary.md). Consult this companion guide if you come across a term alien to you, or just need to refresh your memory on a complicated topic.
+
+## Questions
+
+1\. What has been implemented to ensure the stability and reliability of the Cardano Foundation’s project?\
+A) Centralized audits\
+**B) Unit tests**\
+C) Manual calculations\
+D) Community voting
+
+2\. What is the purpose of the “treasury development” section in the repository?\
+**A) To compare the actual ADA put into the treasury with the expected 20% for each epoch**\
+B) To list the total transaction fees for each epoch\
+C) To provide a guide for creating new stake pools\
+D) To outline the Cardano consensus protocol
