@@ -30,3 +30,29 @@ This knowledge empowers people to choose a stake pool that fits with their visio
 Note that Cardano uses a [Chimeric Ledger](https://iohk.io/en/research/library/papers/chimeric-ledgers-translating-and-unifying-utxo-based-and-account-based-cryptocurrencies/), where reward accounts are distinct from UTXOs, and are more akin to accounts in account-based blockchains. They are used for accumulating staking rewards, rather than using UTXOs, in order to avoid creating a large number of UTXOs with tiny values. Reward accounts are special on Cardano and cannot be created arbitrarily. When a user registers a staking credential, the system automatically creates a reward account.
 
 ![Chimeric ledger: Cardano combines the UTxO model for balances with an account model for rewards](Assets/part_5.6.png)
+
+## Questions
+
+1\. What are the two sources of consensus rewards in Cardano?\
+**A) Transaction fees and the reserve**\
+B) Block creation and transaction validation\
+C) Staking and delegation\
+D) Mining and minting
+
+2\. What is the initial step in the Cardano rewards calculation process?\
+A) Calculating individual delegator rewards directly\
+**B) Determining the total rewards pot, including new reserves, fees, and treasury**\
+C) Distributing rewards to stake pool operators only\
+D) Taking snapshots of unregistered stake accounts
+
+3\. How often is a slot executed on the Cardano network, and what challenge does this pose for developers?\
+A) Every 60 seconds, making the code easy to follow\
+**B) Every second, making the slot-based scheduler challenging to read for those unfamiliar**\
+C) Every 5 minutes, simplifying reward calculations\
+D) Every 10 seconds, eliminating the need for optimizations
+
+4\. Why does Cardano use a Chimeric Ledger with reward accounts distinct from UTXOs?\
+A) To create a large number of UTXOs with tiny values\
+B) To simplify the staking process by using UTXOs exclusively\
+**C) To accumulate staking rewards and avoid creating many small-valued UTXOs**\
+D) To allow arbitrary creation of reward accounts by users
