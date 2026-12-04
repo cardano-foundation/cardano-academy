@@ -6,7 +6,7 @@ In proof-of-stake blockchains, as with proof-of-work, nodes compete with one ano
 
 Cardano's proof of stake consensus algorithm pseudo-randomly selects block producers. The distribution of tokens among all block producers forms the basis for the random function. A block producer's chances of being chosen to produce a given block increase proportionally to the number of tokens they hold compared to other block producers.
 
-![Staking on Cardano: proof of stake compared with proof of work across participation, rewards and attacks](assets/part_1.1.png)
+![Staking on Cardano: proof of stake compared with proof of work across participation, rewards and attacks](Assets/part_1.1.png)
 
 ## Pledged, delegated and active stake
 
