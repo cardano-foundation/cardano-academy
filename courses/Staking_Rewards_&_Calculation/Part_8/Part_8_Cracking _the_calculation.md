@@ -13,3 +13,17 @@ Most of the time, the treasury value averages around 3,500 ada higher than the f
 Moving forward, the Foundation intends to utilize the reports and interactive charts coming from this repository to explain ada tokenomics to regulators, businesses, and institutions.
 
 An open source approach always enriches the ecosystem, offering mutual benefits to all involved parties while simultaneously fostering transparency and improving the likelihood of widespread adoption of blockchain technology. The Cardano Foundation, therefore, plans to continue open sourcing repositories and solutions with a view to promoting Cardano’s open source maturity.
+
+## Questions
+
+1\. What does the Cardano Foundation generate alongside every new version of the repository?\
+A) A new consensus protocol\
+B) A closed-source database\
+C) A staking pool\
+**D) A report**
+
+2\. What does the pool reap rule do with unclaimable pool deposits?\
+A) Distributes them to active stake pools\
+**B) Directs them back to the treasury**\
+C) Converts them into transaction fees\
+D) Discards them entirely
