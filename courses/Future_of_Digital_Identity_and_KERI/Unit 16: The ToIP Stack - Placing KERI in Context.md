@@ -79,8 +79,8 @@ C. Layer 2 – Communication only<br>
 4. What protocol does KERI use at Layer 3 for credential exchange?<br>
 A. HTTP and HTTPS<br>
 **B. IPEX (Issuance and Presentation Exchange)** <br>
-SMTP (Simple Mail Transfer Protocol)<br>
-FTP (File Transfer Protocol)<br>
+C. SMTP (Simple Mail Transfer Protocol)<br>
+D. FTP (File Transfer Protocol)<br>
 
 5. In the ToIP framework, which layer represents the actual end-user applications?<br>
 A. Layer 1 – Utilities<br>
