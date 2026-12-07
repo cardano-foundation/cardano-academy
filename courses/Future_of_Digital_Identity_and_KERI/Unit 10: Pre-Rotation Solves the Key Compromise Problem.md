@@ -38,32 +38,32 @@ Pre-Rotation transforms digital identity from a disposable asset (lose the key, 
 
 ## Questions
 
-1. In most digital identity systems, what happens if a hacker steals your private key?
-A. **They can impersonate you, sign transactions, and lock you out**
-B. Nothing, because keys can be changed instantly
-C. The system automatically generates a new key for you
-D. Your identity is temporarily suspended until you call a helpdesk
+1. In most digital identity systems, what happens if a hacker steals your private key?<br>
+A. **They can impersonate you, sign transactions, and lock you out**<br>
+B. Nothing, because keys can be changed instantly<br>
+C. The system automatically generates a new key for you<br>
+D. Your identity is temporarily suspended until you call a helpdesk<br>
 
-2. What is the core principle of Pre-Rotation?
-A. Use the same key for signing and rotating for simplicity
-B. **Don’t use the same key for signing and rotating**
-C. Rotate keys every 24 hours automatically
-D. Store all keys on the blockchain
+2. What is the core principle of Pre-Rotation?<br>
+A. Use the same key for signing and rotating for simplicity<br>
+B. **Don’t use the same key for signing and rotating**<br>
+C. Rotate keys every 24 hours automatically<br>
+D. Store all keys on the blockchain<br>
 
-3. In the “sealed envelope” analogy, what is published at inception?
-A. Both Key Set A and Key Set B in full
-B. Only the hash of Key Set A
-C. **Key Set A in full and only the hash of Key Set B**
-D. Neither key set – both remain hidden
+3. In the “sealed envelope” analogy, what is published at inception?<br>
+A. Both Key Set A and Key Set B in full<br>
+B. Only the hash of Key Set A<br>
+C. **Key Set A in full and only the hash of Key Set B**<br>
+D. Neither key set – both remain hidden<br>
 
-4. Why is Pre-Rotation considered “quantum resistant”?
-A. **The next key is protected by a hash, which quantum computers struggle to reverse**
-B. It uses quantum computers to generate keys
-C. It disables all encryption when a quantum attack is detected
-D. It requires approval from a quantum-safe Certificate Authority
+4. Why is Pre-Rotation considered “quantum resistant”?<br>
+A. **The next key is protected by a hash, which quantum computers struggle to reverse**<br>
+B. It uses quantum computers to generate keys<br>
+C. It disables all encryption when a quantum attack is detected<br>
+D. It requires approval from a quantum-safe Certificate Authority<br>
 
-5. What are “hot” keys and “cold” keys in the context of Pre-Rotation?
-A. Hot keys are used for encryption; cold keys are used for decryption
-B. Hot keys are expired; cold keys are active
-C. Hot keys belong to the issuer; cold keys belong to the holder
-D. **Hot keys are active signing keys on your device; cold keys are hidden rotation keys kept offline**
+5. What are “hot” keys and “cold” keys in the context of Pre-Rotation?<br>
+A. Hot keys are used for encryption; cold keys are used for decryption<br>
+B. Hot keys are expired; cold keys are active<br>
+C. Hot keys belong to the issuer; cold keys belong to the holder<br>
+D. **Hot keys are active signing keys on your device; cold keys are hidden rotation keys kept offline**<br>
