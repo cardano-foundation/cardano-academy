@@ -49,24 +49,13 @@ vLEI Ready: It is compatible with the new global standard for legal identity (GL
 
 ## The Strategic Summary
 
-Feature
-Ledger-Anchored Identity
-KERI-Based Identity (Veridian)
-Trust Basis
-Trust the Ledger/Server
-Trust the Cryptographic History
-Key Theft
-Catastrophic (Game Over)
-Recoverable (Pre-Rotation)
-Interoperability
-Chain-Specific
-Universal (One Protocol)
-Credentials
-Isolated Snapshots
-Chained Graphs (ACDC)
-Cost
-Inherits Chain Fees
-Minimal (Off-Chain by Default)
+ | Feature | Ledger-Anchored Identity | KERI-Based Identity (Veridian) |
+  | --- | --- | --- |
+  | Trust Basis | Trust the Ledger/Server | Trust the Cryptographic History |
+  | Key Theft | Catastrophic (Game Over) | Recoverable (Pre-Rotation) |
+  | Interoperability | Chain-Specific | Universal (One Protocol) |
+  | Credentials | Isolated Snapshots | Chained Graphs (ACDC) |
+  | Cost | Inherits Chain Fees | Minimal (Off-Chain by Default) |
 
 
 ## Conclusion 
