@@ -51,32 +51,32 @@ Authentic Chained Data Containers are more than just a replacement for digital b
 
 ## Questions
 
-1. What does ACDC stand for?
-A. **Authentic Chained Data Containers**
-B. Automated Credential Distribution Chain
-C. Advanced Cryptographic Data Certificates
-D. Autonomic Credential Delivery Channels
+1. What does ACDC stand for?<br>
+A. **Authentic Chained Data Containers**<br>
+B. Automated Credential Distribution Chain<br>
+C. Advanced Cryptographic Data Certificates<br>
+D. Autonomic Credential Delivery Channels<br>
 
-2. How are ACDCs structured?
-A. **As Directed Acyclic Graphs (DAGs) with one-way links**
-B. As flat, standalone PDF files
-C. As circular reference chains
-D. As simple key-value pairs stored in a database
+2. How are ACDCs structured?<br>
+A. **As Directed Acyclic Graphs (DAGs) with one-way links**<br>
+B. As flat, standalone PDF files<br>
+C. As circular reference chains<br>
+D. As simple key-value pairs stored in a database<br>
 
-3. How do ACDCs avoid “link rot” compared to standard W3C Verifiable Credentials?
-A. They store all data on a central web server with guaranteed uptime
-B. **They use Self-Addressing Identifiers (SAIDs) instead of web URLs for schema referencing**
-C. They require annual renewal from the issuer
-D. They use blockchain-hosted URLs that never change
+3. How do ACDCs avoid “link rot” compared to standard W3C Verifiable Credentials?<br>
+A. They store all data on a central web server with guaranteed uptime<br>
+B. **They use Self-Addressing Identifiers (SAIDs) instead of web URLs for schema referencing**<br>
+C. They require annual renewal from the issuer<br>
+D. They use blockchain-hosted URLs that never change<br>
 
-4. What is the “killer feature” of ACDCs?
-A. They can be printed on paper
-B. They are free to issue and verify
-C. **Data chaining – the ability to link credentials together to model provenance and delegation**
-D. They work without any cryptography
+4. What is the “killer feature” of ACDCs?<br>
+A. They can be printed on paper<br>
+B. They are free to issue and verify<br>
+C. **Data chaining – the ability to link credentials together to model provenance and delegation**<br>
+D. They work without any cryptography<br>
 
-5. In the vLEI example, what does the OOR credential represent?
-A. A company’s financial audit report
-B. A software license for the Veridian platform
-C. A blockchain transaction receipt
-D. **An Official Organisational Role held by an individual, such as a CEO**
+5. In the vLEI example, what does the OOR credential represent?<br>
+A. A company’s financial audit report<br>
+B. A software license for the Veridian platform<br>
+C. A blockchain transaction receipt<br>
+D. **An Official Organisational Role held by an individual, such as a CEO**<br>
