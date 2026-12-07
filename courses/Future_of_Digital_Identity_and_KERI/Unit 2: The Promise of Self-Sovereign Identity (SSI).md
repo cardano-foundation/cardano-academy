@@ -64,7 +64,7 @@ C. Using a universal password shared by all users<br>
 D. Calling a helpdesk to confirm your identity<br>
 
 5. What does a Key Event Log (KEL) allow you to do?<br>
-A. A. Store your passwords in the cloud<br>
+A. Store your passwords in the cloud<br>
 B.**Take your identity anywhere without being tied to a specific network**<br>
 C. Access another person’s identity records<br>
 D. Bypass all cryptographic verification<br>
