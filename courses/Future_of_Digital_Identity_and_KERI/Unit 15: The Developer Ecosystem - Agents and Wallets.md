@@ -93,28 +93,28 @@ By using these tools, you can build apps that are secure by default, without nee
 A. On the KERIA cloud server<br>
 B. In a centralised key management service<br>
 C. On the blockchain<br>
-D. On the edge – the user’s device (mobile app or browser)<br>
+**D. On the edge – the user’s device (mobile app or browser)** <br>
 
 2. What is KERIA?<br>
 A. A mobile wallet application for end users<br>
 B. A programming language for writing smart contracts<br>
-C. A multi-tenant backend server that stores logs and routes messages<br>
+**C. A multi-tenant backend server that stores logs and routes messages**<br>
 D. A type of cryptographic hash algorithm<br>
 
 3. What does the boot() command do when a Signify client connects to KERIA?<br>
 A. It downloads the entire blockchain to the user’s device<br>
-B. It tells KERIA to create a dedicated agent instance and database for the new user<br>
+**B. It tells KERIA to create a dedicated agent instance and database for the new user**<br>
 C. It generates a new blockchain address for the user<br>
 D. It deletes the user’s previous identity records<br>
 
 4. Why does Veridian’s architecture keep private keys on the edge device?<br>
-A. So that even if the entire cloud server is compromised, no user can be impersonated<br>
+**A. So that even if the entire cloud server is compromised, no user can be impersonated**<br>
 B. To save cloud storage costs<br>
 C. Because edge devices have faster processors<br>
 D. Because cloud servers cannot perform cryptographic operations<br>
 
 5. What recovery mechanism does the Veridian Wallet use?<br>
 A. Email-based password reset<br>
-B. An 18-word BIP 39 recovery phrase<br>
+**B. An 18-word BIP 39 recovery phrase**<br>
 C. Fingerprint scanning at a verified kiosk<br>
 D. Calling customer support to verify your identity<br>
