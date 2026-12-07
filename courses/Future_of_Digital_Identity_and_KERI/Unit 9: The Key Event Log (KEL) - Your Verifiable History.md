@@ -2,9 +2,7 @@
 
 ## The Digital Logbook 
 
-Think of the Key Event Log (KEL) as the ship's logbook for your digital identity. In most identity systems, the “truth” lives in a central database. Even with blockchains, your identity verification still depends on connecting to the network. 
-
-KERI changes this by putting the truth in a file that you control. The KEL is a cryptographically secured, chronological diary of your identity's life. It records every time you created keys, changed them, or revoked them.
+Think of the Key Event Log (KEL) as the ship's logbook for your digital identity. In most identity systems, the “truth” lives in a central database. Even with blockchains, your identity verification still depends on connecting to the network. KERI changes this by putting the truth in a file that you control. The KEL is a cryptographically secured, chronological diary of your identity's life. It records every time you created keys, changed them, or revoked them.
 
 ## Why "Autonomic"? 
 
