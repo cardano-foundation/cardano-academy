@@ -1,8 +1,8 @@
-# Aiken: eUTxO smart contracts on Cardano
+# Agentic Coding on Cardano
 
 ## Overview
 
-This folder contains the content for the Academy Aiken course.
+This folder contains the content for the Academy 'Agentic Coding' course.
 
 ## How to contribute
 
