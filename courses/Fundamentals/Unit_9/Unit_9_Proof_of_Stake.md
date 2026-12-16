@@ -69,7 +69,7 @@ B) a nonce\
 **C) a random election method**\
 D) digital signatures
 
-2\. A ‘validator’ is a generic term but think of it as the entity responsible for validating the next block on the chain. On Ethereum, this is called?\
+2\. A ‘validator’ is a generic term but think of it as the entity responsible for validating the next block on the chain. On Cardano, this is called?\
 **A) a stake pool**\
 B) useful proof of work\
 C) a miner, or mining pool\
