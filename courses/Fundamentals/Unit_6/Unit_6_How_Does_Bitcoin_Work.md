@@ -24,7 +24,7 @@ A **Bitcoin transaction** is a transfer of value between users. The sender in th
 
 ![Bitcoin protocol: a sender combines inputs 01 and 02 into a value, producing an output value for the receiver and change back to the sender's wallet](Assets/unit_6.6.png)
 
-If you buy a book that costs 8 coins, and you send 10 coins, you get 2 coins back as change. The value of the **input(s)** in a transaction must always match the value of the **output(s).** In other words, **sum of inputs = sum of outputs - transaction fee**.
+If you buy a book that costs 8 coins, and you send 10 coins, you get 2 coins back as change. The value of the **input(s)** in a transaction must always match the value of the **output(s).** In other words, **sum of inputs = sum of outputs + transaction fee**.  
 
 ![Bitcoin protocol example: a 10 coin input pays a value of 8 coins and returns a 2 coin output as change; the sum of inputs equals the sum of outputs minus the transaction fee](Assets/unit_6.7.png)
 
