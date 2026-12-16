@@ -39,8 +39,8 @@ D) Silver Spoon
 2\. In a truly decentralized network, changes are implemented with which of the following?\
 A) Byron reboots\
 B) restarts\
-**C) soft forks**\
-D) hard forks
+**C) Hard forks and soft forks**\
+D) updates pushed by a central administrator
 
 3\. True or False. Soft forks are backwards compatible upgrades.\
 **A) True**\
