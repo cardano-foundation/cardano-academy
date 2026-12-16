@@ -34,6 +34,8 @@ A **Zero-knowledge (ZK) rollup** is built on top of the existing Layer 1 blockch
 
 **Optimistic rollups** are less secure than ZK Roll-Ups but offer greater flexibility because they don’t require everything to be encoded in a ZK circuit. In contrast to ZK rollups where you prove everything is correct, you are just proving dishonesty (with Fraud proofs) as required. As the name suggests, you optimistically presume transactions are valid, or use fraud proofs to prove false transactions within 7 days.
 
+**Utility tokens** are often confused with security tokens, but they differ in their functions and legal status. Utility tokens are intended to give access to a product or service rather than represent ownership or investment in a company or asset. However, calling a token a "utility token" does not exempt it from regulation: depending on how it is sold and used, regulators may still treat it as a security, and in some jurisdictions (for example, the EU under MiCA) utility tokens are subject to their own disclosure rules.
+
 **ZK rollups** are more scalable as they consume less blockchain resources compared to Optimistic rollups. ZK rollups are difficult to implement today, mainly because they take time to compile and can slow down your dApp. This is improving every year, however, and it is a hot research space.
 
 **Liquid democracy** is a form of collective decision-making, with elements of direct democracy and representative democracy meshed together through the use of software. Voters either vote on issues directly, or delegate their voting power to a trusted third party.
