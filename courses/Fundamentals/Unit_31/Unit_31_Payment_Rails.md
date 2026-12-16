@@ -47,6 +47,6 @@ C) Society for Worldwide Interbank Financial Telecommunications (SWIFT)\
 D) Credit card networks\
 **E) All of above**
 
-4\. True or False. Blockchain transactions are always irreversible.\
+4\. True or False. Once a blockchain transaction is confirmed, a central authority can reverse it on the user's behalf. \
 A) True\
 **B) False**
