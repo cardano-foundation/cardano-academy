@@ -8,7 +8,7 @@ How does proof of stake (PoS) work? Proof-of-stake algorithms use a **random ele
 
 ![Consensus mechanisms: Proof of Work (PoW) and Proof of Stake (PoS) are two ways of reaching consensus](Assets/unit_9.2.png)
 
-A **‘validator’** is a generic term but think of it as the entity responsible for validating the next block on the chain. On Bitcoin, this is the **miner**, or **mining pool**. On Ethereum, it is the stake pool that is the validator. Also, note that with proof of stake, blocks are said to be **‘forged’**, not mined.
+A **‘validator’** is a generic term but think of it as the entity responsible for validating the next block on the chain. On Bitcoin, this is the **miner**, or **mining pool**. On Ethereum, it is a validator: a node whose operator has deposited ETH as stake. On Cardano, it is a stake pool. Also, note that with proof of stake, blocks are said to be **‘forged’**, not mined.
 
 ![Validators: on Bitcoin the validator is a miner or mining pool, while on Ethereum it is a stake pool](Assets/unit_9.3.png)
 
